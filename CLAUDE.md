@@ -7,8 +7,8 @@ RunningChart is a Vue 3 web application — a pace chart calculator that helps r
 ## Tech Stack
 
 - **Framework:** Vue 3 (Options API) — single production dependency
-- **Build Tool:** Vite 5
-- **Linting:** ESLint 8 + Prettier 3 with `eslint-plugin-vue`
+- **Build Tool:** Vite 8
+- **Linting:** ESLint 10 + Prettier 3 with `eslint-plugin-vue`
 - **No test framework configured**
 
 ## Commands
